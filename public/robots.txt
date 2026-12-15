@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /login
+
+Sitemap: https://movieverse-xyz-76e6.vercel.app/sitemap.xml
