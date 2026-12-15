@@ -1,10 +1,6 @@
 {
   "rewrites": [
     {
-      "source": "/tmdb-proxy/:path*",
-      "destination": "https://api.themoviedb.org/:path*"
-    },
-    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
